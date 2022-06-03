@@ -14,4 +14,4 @@ Installation instructions
 
 3. Install branch 
 
-> cd /data/ && mv openpilot/ backupopenpilotredr && git clone https://github.com/martpoko/openpilot.git -b redragon0.7.9 --recurse-submodules && reboot
+> cd /data/ && mv openpilot/ backupopenpilotredr && git clone https://github.com/martpoko/openpilot.git -b redragon0.7.9 --recurse-submodules && chmod -R 777 /data/openpilot/ && reboot
