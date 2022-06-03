@@ -15,3 +15,11 @@ Installation instructions
 3. Install branch 
 
 > cd /data/ && mv openpilot/ backupopenpilotredr && git clone https://github.com/martpoko/openpilot.git -b redragon0.7.9 --recurse-submodules && chmod -R 777 /data/openpilot/ && reboot
+
+4. Now wait for the install to do its thing
+
+ This should take somewhere around 15-30 mins. If you dont see a comma with a progress bar under it for that long start fresh.
+
+5. Disable disengage on gas
+
+> echo -n "0" > /data/params/d/IsDisengageOnGasEnabled
