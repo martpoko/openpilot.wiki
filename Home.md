@@ -3,7 +3,23 @@ Tuning values are optimized for 2016 NA/CAN VW JETTA HIGHLINE/SEL
 
 Installation instructions
 
-1. Install base openpilot
+fastboot by holding Power + vol down
+
+Go to device manager
+Find the Android device under Other Devices
+Right click on the word Android and choose Update Driver
+Choose Browse my computer for drivers 
+Choose let me pick from a list of available drivers on my computer
+Choose Show all Devices and click next
+Choose Have Disk at bottom Right
+Choose the file android_winusb 
+Choose Android Bootloader Interface and click next 
+Choose Yes 
+Click Install 
+
+flash.ps1 - right click run in powershell
+
+1. Install base openpilot (custom software url: https://smiskol.com/fork/nelsonjchen/085-repair)
 
 -enable community features
 -enable ssh
